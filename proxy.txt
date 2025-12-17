@@ -1,0 +1,19 @@
+# Add your proxies here (one per line)
+http://username:password@ip:port
+http://username:password@ip:port
+
+## Proxy Setup
+- Supports format: USER:PASS@IP:PORT
+- Recommended providers:
+  - Webshare.io
+  - BrightData
+  - SmartProxy.
+
+# =========================================================
+# Project: Zefame-Free 
+# Author: Lê Thiên Khôi(khoilekim3-a11y)
+# Copyright (c) 2025
+#
+# This source code is proprietary and confidential.
+# Unauthorized copying, redistribution, or selling is prohibited.
+# =========================================================
